@@ -27,6 +27,12 @@ All four widget types are supported for these sports:
 | American Football | playbased | ✅ Full support |
 | Handball | flowbased | ✅ Full support |
 | Field Hockey | flowbased | ✅ Full support |
+| Lacrosse-Women | flowbased | ✅ Full support |
+| Lacrosse-Men | flowbased | ✅ Full support |
+| Ice-Hockey | flowbased | ✅ Full support |
+| Softball | playbased | ✅ Full support |
+| Flag Football | playbased | ✅ Full support |
+| Baseball | playbased | ✅ Full support |
 
 ### ⚠️ Partial Widget Support
 
@@ -38,19 +44,6 @@ Limited widget functionality available:
 | Rugby | flowbased | `match_box_score`, `match_team_stats` |
 | Netball | flowbased | `match_box_score`, `match_team_stats` |
 | Water Polo | flowbased | `match_box_score`, `match_team_stats` |
-
-### ❌ No Widget Support
-
-These sports do not currently support widgets:
-
-| Sport | Type | Status |
-|-------|------|--------|
-| Ice-Hockey | flowbased | 🚧 Not supported yet |
-| Lacrosse-Men | flowbased | 🚧 Not supported yet |
-| Lacrosse-Women | flowbased | 🚧 Not supported yet |
-| Baseball | playbased | 🚧 Not supported yet |
-| Softball | playbased | 🚧 Not supported yet |
-| Flag Football | playbased | 🚧 Not supported yet |
 
 ## Related Documentation
 
