@@ -19,7 +19,7 @@ The integration involves five key components:
 1. **Partner** - External organization providing game videos
 2. **PAPI** - Pixellot API that serves as the central integration point
 3. **Subscribers** - Internal systems that receive content notifications
-4. **Edge** - Processing component that interacts with PlayOn
+4. **Advantage** - Processing component that interacts with PlayOn
 5. **PlayOn** - Game management system that associates content with teams
 
 ## Integration Flow
@@ -114,10 +114,10 @@ Content-Type: application/json
 
 ### 6. Notification Chain
 - PAPI notifies subscribers about the newly available content
-- Subscribers forward this notification to the Edge component
+- Subscribers forward this notification to the Advantage component
 
 ### 7. PlayOn Integration
-- Edge retrieves game information by sending a GET request to PlayOn via `/gameId`
+- Advantage retrieves game information by sending a GET request to PlayOn via `/gameId`
 - PlayOn creates the game entry in its system
 - PlayOn associates the game with the relevant teams based on provided metadata
 
